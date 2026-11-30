@@ -1769,6 +1769,15 @@ a {
   .band-actions .btn {
     width: 100%;
   }
+  /* Mobile only: a bigger home headline with room above and below it */
+  .hero-title {
+    margin: 26px 0 26px;
+    font-size: clamp(40px, 11.6vw, 50px);
+    line-height: 1.04;
+  }
+  .hero-lead {
+    margin-top: 0;
+  }
   .services,
   .sectors-grid,
   .team,
