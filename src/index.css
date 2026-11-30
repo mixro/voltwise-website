@@ -959,40 +959,79 @@ a {
 
 /* ---------- Call band ---------- */
 
+/* Photo sits behind the text; the shade keeps the words readable. */
 .band {
   position: relative;
-  padding: 96px 0;
-  background: var(--ink);
   overflow: hidden;
+  background: var(--ink);
+  color: var(--on-dark);
+}
+
+.band-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 30%;
 }
 
 .band-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(14, 15, 17, 0.95) 0%, rgba(14, 15, 17, 0.82) 60%, rgba(14, 15, 17, 0.6) 100%);
+  background: linear-gradient(90deg, rgba(14, 15, 17, 0.94) 0%, rgba(14, 15, 17, 0.82) 45%, rgba(14, 15, 17, 0.45) 100%);
 }
 
-.band-inner {
+.wrap.band-inner {
   position: relative;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  padding-top: 88px;
+  padding-bottom: 88px;
 }
 
-.band-inner > div:first-child {
+.band-text {
   max-width: 620px;
 }
 
-.band-inner .title {
-  margin-top: 0;
+.band-text .title {
+  margin-top: 12px;
+  font-size: clamp(28px, 3.2vw, 40px);
+}
+
+.band-text .lead {
+  margin-top: 14px;
+  font-size: 17px;
 }
 
 .band-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 12px;
+}
+
+@media (max-width: 920px) {
+  .band-shade {
+    background: linear-gradient(180deg, rgba(14, 15, 17, 0.88) 0%, rgba(14, 15, 17, 0.8) 100%);
+  }
+
+  .wrap.band-inner {
+    gap: 26px;
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+}
+
+@media (max-width: 640px) {
+  .band-actions {
+    flex-direction: column;
+  }
+
+  .band-actions .btn {
+    width: 100%;
+  }
 }
 
 /* ---------- Contact ---------- */
