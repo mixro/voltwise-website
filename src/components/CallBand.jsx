@@ -7,9 +7,10 @@ export default function CallBand({ title = 'Have a project or a problem with you
       <img className="band-img" src={images.linework} alt="" loading="lazy" />
       <div className="band-shade" />
       <div className="wrap band-inner">
-        <div>
+        <div className="band-text">
+          <span className="kicker kicker-light">Talk to an engineer</span>
           <h2 className="title title-light">{title}</h2>
-          <p className="lead lead-light">Talk to an engineer today — call us or send a WhatsApp message.</p>
+          <p className="lead lead-light">Call us or send a WhatsApp message to discuss your project.</p>
         </div>
         <div className="band-actions">
           <a className="btn btn-red btn-lg" href={whatsappLink()} target="_blank" rel="noreferrer">
