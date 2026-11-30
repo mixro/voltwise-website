@@ -1,4 +1,5 @@
 import Hero from '../components/Hero.jsx';
+import TrustBar from '../components/TrustBar.jsx';
 import CallBand from '../components/CallBand.jsx';
 import { ArrowIcon, CheckIcon, ChecklistIcon, EngineeringIcon, PowerDataIcon, ShieldIcon } from '../components/Icons.jsx';
 import { electricalServices, ictServices, images, process, why } from '../data/site.js';
@@ -41,6 +42,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <TrustBar />
 
       <section className="section">
         <div className="wrap">

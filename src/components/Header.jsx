@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import logoDark from '../assets/logo-dark.png';
-import { contact, nav } from '../data/site.js';
+import { nav, whatsappLink } from '../data/site.js';
 import { Link } from '../Router.jsx';
 import { useRouter } from '../router-context.js';
-import { CloseIcon, MenuIcon, PhoneIcon } from './Icons.jsx';
+import { CloseIcon, MenuIcon } from './Icons.jsx';
 
 export default function Header() {
   const { path } = useRouter();
@@ -39,9 +39,14 @@ export default function Header() {
               {item.label}
             </Link>
           ))}
-          <a href={contact.phoneHref} className="btn btn-red nav-call" onClick={close}>
-            <PhoneIcon width={18} height={18} />
-            {contact.phoneDisplay}
+          <a
+            href={whatsappLink('Hello VOLTWISE, I would like a quote.')}
+            className="btn btn-red nav-call"
+            target="_blank"
+            rel="noreferrer"
+            onClick={close}
+          >
+            Get a quote
           </a>
         </nav>
 
